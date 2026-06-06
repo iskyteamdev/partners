@@ -1,0 +1,42 @@
+name: API Change
+description: Изменение или добавление API-эндпоинта
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+      description: Что нужно изменить / добавить и зачем
+    validations:
+      required: true
+
+  - type: textarea
+    id: endpoints
+    attributes:
+      label: Эндпоинты
+      description: Метод, путь, параметры, тело запроса/ответа
+      placeholder: |
+        POST /api/v1/users
+        Body: { "name": "string", "email": "string" }
+        Response: 201 { "id": "uuid", ... }
+    validations:
+      required: true
+
+  - type: dropdown
+    id: breaking
+    attributes:
+      label: Breaking change?
+      options:
+        - "Нет"
+        - "Да"
+
+  - type: textarea
+    id: migration
+    attributes:
+      label: Миграции БД
+      description: Нужны ли изменения в базе данных
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Примечания
+      description: Обратная совместимость, зависимости, связанные сервисы

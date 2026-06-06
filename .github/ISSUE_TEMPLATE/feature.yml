@@ -1,0 +1,32 @@
+name: Feature
+description: Новая функциональность
+type: Фича
+labels: ["feature"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+      description: Что нужно сделать и зачем
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии приёмки
+      description: Когда задача считается выполненной
+      value: |
+        - [ ] 
+        - [ ] 
+        - [ ] 
+        
+  - type: textarea
+    id: notes
+    attributes:
+      label: Примечания
+      description: Дополнительный контекст, зависимости, ссылки
+      placeholder: |
+        - использовать этот API: [ссылка](https://example.com/api.png)
+        - использовать эту библиотеку: [ссылка](https://example.com/library.png)
+        - сделать как здесь: [ссылка](https://example.com/example.png)
